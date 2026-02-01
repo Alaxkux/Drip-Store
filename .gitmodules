@@ -1,0 +1,3 @@
+[submodule "Drip-Store"]
+	path = Drip-Store
+	url = https://github.com/Alaxkux/Drip-Store.git
